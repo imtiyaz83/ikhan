@@ -52,7 +52,7 @@ const HeroSection = () => {
 
             {/* Learn More Button */}
             <a 
-              href="https://imtiyazkhan.in/ebooks/MBAx_7-Steps-to-Build-a-Second-Source-of-Income.pdf" 
+              href="https://imtiyazkhan.in/MBAx_7-Steps-to-Build-a-Second-Source-of-Income.pdf" 
               target="_blank" 
               rel="noopener noreferrer"
             >
